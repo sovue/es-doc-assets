@@ -52,13 +52,13 @@ tree: # Оставлены только переписанные или пере
       - rpyc_rpa
       - mobile_port
       - errors
+      - rkk_project_410_api
   - heading: Примеры кода
     children:
       - autoinit
       - code_snippets
       - code_examples
       - custom_map
-      - rkk_project_410_api
   - heading: Сложные примеры
     children:
       - keymap
