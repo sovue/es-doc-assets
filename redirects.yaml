@@ -71,6 +71,16 @@ redirects:
     url: https://t.me/sovue_esdoc?direct
     note: Связаться с разработчиками напрямую
 
+  # ------------------------------------------------------------
+
+  git-installer:
+    url: https://github.com/git-for-windows/git/releases/latest
+    note: Установщик последней версии git для Windows
+
+  github-installer:
+    url: https://central.github.com/deployments/desktop/desktop/latest/win32
+    note: Установщик последней версии GitHub Desktop для Windows
+
   # ── Тестировочные ───────────────────────────────────────────
 
   watchertest:
